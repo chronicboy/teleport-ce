@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "teleport-ce",
+  "version": "${version}",
+  "name": "Teleport CE",
+  "description": "Teleport commands for BTW CE SMP",
+  "authors": [
+    "chronicboy31"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/teleport-ce/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "btw:addon": [
+      "btw.community.teleport.TeleportAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "1.6.4",
+    "btw": ">=3.0.0"
+  }
+}
